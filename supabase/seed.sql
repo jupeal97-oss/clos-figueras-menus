@@ -1,0 +1,1 @@
+-- Los datos fijos (menús e idiomas) están en la migración.
